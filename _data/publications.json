@@ -1,0 +1,213 @@
+[
+  {
+    "group": "Peer-reviewed conference papers",
+    "year": "2027",
+    "title": "The surrogate is not the reward: Post-surrogate primary-outcome acquisition in contextual bandits",
+    "authors": "Lee, K., and Kosorok, M. R.",
+    "venue": "International Conference on Learning Representations (ICLR 2027)",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://openreview.net/pdf?id=SfWZoW1tol"
+      }
+    ],
+    "featured": "ICLR 2027",
+    "news": "Dec 2026",
+    "announcement": "Our paper on measuring costly outcomes in contextual bandits was accepted to ICLR 2027."
+  },
+  {
+    "group": "Peer-reviewed conference papers",
+    "year": "2024",
+    "title": "Mixed-effects contextual bandits",
+    "authors": "Lee, K., Paik, M. C., Oh, M.-H., and Kim, G.-S.",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2024)",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29243"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/KyungbokLee/Mixed-Effects-Contextual-Bandits"
+      }
+    ],
+    "featured": "AAAI 2024"
+  },
+  {
+    "group": "Peer-reviewed conference papers",
+    "year": "2023",
+    "title": "Double doubly robust Thompson sampling for generalized linear contextual bandits",
+    "authors": "Kim, W., Lee, K., and Paik, M. C.",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2023)",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26001/25773"
+      }
+    ]
+  },
+  {
+    "group": "Journal articles",
+    "year": "2026",
+    "title": "Personalized digital care program allocation for older adults: Reinforcement learning-based simulation study",
+    "authors": "Kim, H., Lee, K., Yi, J. Y., and Paik, M. C.",
+    "venue": "JMIR Aging, 9, e86710",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.2196/86710"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/KyungbokLee/Hyper-Personalization-in-Digital-Care-Public"
+      }
+    ]
+  },
+  {
+    "group": "Journal articles",
+    "year": "2022",
+    "title": "Conditional Wasserstein generator",
+    "authors": "Kim, Y.-G., Lee, K., and Paik, M. C.",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://ieeexplore.ieee.org/abstract/document/9944913"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/kyg0910/Conditional-Wasserstein-Generator"
+      }
+    ],
+    "featured": "IEEE TPAMI"
+  },
+  {
+    "group": "Journal articles",
+    "year": "2021",
+    "title": "Longitudinal proteomic profiling provides insights into host response and proteome dynamics in COVID-19 progression",
+    "authors": "Lee, J.-S., Han, D., Kim, S. Y., Hong, K. H., Jang, M.-J., Kim, M. J., Kim, Y.-G., Park, J. H., Cho, S. I., Park, W. B., Lee, K., Shin, H. S., Oh, H. S., Kim, T. S., Park, S. S., and Seong, M.-W.",
+    "venue": "Proteomics",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1002/pmic.202000278"
+      }
+    ]
+  },
+  {
+    "group": "Journal articles",
+    "year": "2021",
+    "title": "Noninvasive prenatal test of single-gene disorders by linked-read direct haplotyping: Application in various diseases",
+    "authors": "Lee, J.-S., Lee, K., Song, H., Sun, C., Kim, M. J., Cho, S. I., Lee, Y. K., Park, S. S., and Seong, M.-W.",
+    "venue": "European Journal of Human Genetics",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.nature.com/articles/s41431-020-00759-9"
+      }
+    ]
+  },
+  {
+    "group": "Journal articles",
+    "year": "2020",
+    "title": "Direct haplotyping-based noninvasive prenatal test for myotonic dystrophy type 1 with large CTG expansion",
+    "authors": "Lee, J.-S., Lee, K., Song, H., Sun, C., Kim, M. J., Cho, S. I., Lee, Y. K., Park, S. S., and Seong, M.-W.",
+    "venue": "Clinical Chemistry",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://academic.oup.com/clinchem/article/66/4/614/5804948"
+      }
+    ]
+  },
+  {
+    "group": "Preprints and manuscripts under review",
+    "year": "2026",
+    "title": "A statistical framework for stage-heterogeneous cyclic offline decision processes",
+    "authors": "Lee, K., Cristello Sarteau, A., and Kosorok, M. R.",
+    "venue": "",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.11679"
+      }
+    ]
+  },
+  {
+    "group": "Preprints and manuscripts under review",
+    "year": "2026",
+    "title": "What a data release must preserve for off-policy evaluation",
+    "authors": "Lee, K., Zou, Y., and Kosorok, M. R.",
+    "venue": "",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.15283"
+      }
+    ]
+  },
+  {
+    "group": "Preprints and manuscripts under review",
+    "year": "2026",
+    "title": "The fidelity and feedback traps: The case for digital twins in health as modular evolving causal systems",
+    "authors": "Freeman, N. L. B., Lee, K., Yu, C., Zou, Y., Li, D., and Kosorok, M. R.",
+    "venue": "",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2607.27192"
+      }
+    ]
+  },
+  {
+    "group": "Preprints and manuscripts under review",
+    "year": "2024",
+    "title": "Doubly-robust off-policy evaluation with estimated logging policy",
+    "authors": "Lee, K., and Paik, M. C.",
+    "venue": "",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2404.01830"
+      }
+    ]
+  },
+  {
+    "group": "Preprints and manuscripts under review",
+    "year": "2023",
+    "title": "Wasserstein geodesic generator for conditional distributions",
+    "authors": "Kim, Y.-G., Lee, K., Choi, Y., Won, J.-H., and Paik, M. C.",
+    "venue": "",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2308.10145"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/kyg0910/Wasserstein-Geodesic-Generator-for-Conditional-Distributions"
+      }
+    ]
+  },
+  {
+    "group": "Preprints and manuscripts under review",
+    "year": "",
+    "title": "Personalized, adaptive recommendations for meal/snack macronutrient composition and timing to optimize near-term percent time in range among adolescents with type 1 diabetes: A proof-of-concept",
+    "authors": "Cristello Sarteau, A., Lee, K., Kosorok, M. R., Gordon-Larsen, P., Poole, C., Smart, C., and Mayer-Davis, E. L.",
+    "venue": "Manuscript",
+    "links": []
+  },
+  {
+    "group": "Patents",
+    "year": "",
+    "title": "Method and apparatus for conditional data generation using conditional Wasserstein generator.",
+    "authors": "Paik, M. C., Kim, Y.-G., and Lee, K.",
+    "venue": "Republic of Korea patent",
+    "links": [
+      {
+        "label": "Info",
+        "url": "https://doi.org/10.8080/1020210105611"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+---
+title: Publications
+permalink: /publications/
+---
+<h1>Publications</h1>
+{% for p in site.data.publications %}
+{% if p.group != previous %}<h2>{{ p.group }}</h2>{% endif %}
+{% assign previous = p.group %}
+<article><strong>{{ p.title | escape }}</strong><small>{{ p.authors }}</small>
+<em>{{ p.venue | escape }}</em> {{ p.year }}
+{% for l in p.links %}<a href="{{ l.url | escape }}">{{ l.label }}</a>{% endfor %}</article>
+{% endfor %}

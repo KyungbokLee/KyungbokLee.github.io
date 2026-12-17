@@ -1,31 +1,20 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
-</html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} · Kyungbok Lee</title>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header><a class="brand" href="/">Kyungbok Lee</a>
+<nav aria-label="Main">
+<a href="/research/"{% if page.title == 'Research' %} aria-current="page"{% endif %}>Research</a>
+<a href="/publications/"{% if page.title == 'Publications' %} aria-current="page"{% endif %}>Publications</a>
+<a href="/talks/"{% if page.title == 'Talks' %} aria-current="page"{% endif %}>Talks</a>
+<a href="/teaching/"{% if page.title == 'Teaching' %} aria-current="page"{% endif %}>Teaching</a>
+<a href="/cv/"{% if page.title == 'CV' %} aria-current="page"{% endif %}>CV</a>
+</nav></header>
+<main>{{ content }}</main>
+<footer>Kyungbok Lee · UNC Chapel Hill <a href="mailto:kyungbok@unc.edu">kyungbok@unc.edu</a></footer>
+</body></html>
