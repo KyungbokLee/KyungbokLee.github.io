@@ -5,6 +5,8 @@ redirect_from: [/resume, /resume/]
 ---
 # Curriculum vitae
 
+[**Download my current CV (PDF)**](/assets/cv.pdf)
+
 ## Current appointment
 
 **Postdoctoral Research Associate**  
@@ -21,5 +23,3 @@ Advisor · [Myunghee Cho Paik](https://scholar.google.com/citations?user=ww1zLWE
 ## Academic work
 
 [Publications](/publications/) · [Talks](/talks/) · [Teaching](/teaching/)
-
-[Request my current CV](mailto:kyungbok@unc.edu) · [Archived CV (2024 PDF)](https://github.com/KyungbokLee/KyungbokLee.github.io/blob/master/_pages/CV.pdf)
